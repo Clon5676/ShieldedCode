@@ -36,6 +36,8 @@
 *.xcworkspace
 *.sln
 *.suo
+*.user
+*.vswhere
 *.opensdf
 *.sdf
 *.VC.db
@@ -73,3 +75,17 @@ Plugins/**/Intermediate/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+
+
+# Project-specific
+FileOpenOrder/
+
+# External / Local User files
+.idea/
+.vscode/
+
+/Crashes/
+
+/Logs/*
+ShieldedCode/Saved/Logs/*
+
