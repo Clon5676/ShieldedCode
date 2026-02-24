@@ -4442,3 +4442,58 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.02.24-11.58.16:503][999]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Blueprints/BP_Player_Auto4
 [2026.02.24-11.58.16:503][999]LogSavePackage: Moving '../../../../../../Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Saved/BP_Player_Auto42D25704A46DBB5563CEE4281B49DF577.tmp' to '../../../../../../Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Saved/Autosaves/Game/Blueprints/BP_Player_Auto4.uasset'
 [2026.02.24-11.58.16:504][999]LogFileHelpers: Auto-saving content packages took 0.014
+[2026.02.24-11.58.57:309][122]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 11102.371094
+[2026.02.24-11.58.58:641][126]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.02.24-11.58.58:641][126]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 11103.371094, Update Interval: 356.174805
+[2026.02.24-12.00.19:018][516]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.02.24-12.00.19:027][516]LogPlayLevel: [PlayLevel] Compiling BP_Player before play...
+[2026.02.24-12.00.19:107][516]LogUObjectHash: Compacting FUObjectHashTables data took   1.32ms
+[2026.02.24-12.00.19:111][516]LogPlayLevel: PlayLevel: Blueprint regeneration took 85 ms (1 blueprints)
+[2026.02.24-12.00.19:111][516]LogPlayLevel: Creating play world package: /Game/Maps/UEDPIE_0_Map2D
+[2026.02.24-12.00.19:113][516]LogPlayLevel: PIE: StaticDuplicateObject took: (0.001475s)
+[2026.02.24-12.00.19:113][516]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Maps/Map2D.Map2D to /Game/Maps/UEDPIE_0_Map2D.Map2D (0.001525s)
+[2026.02.24-12.00.19:146][516]LogUObjectHash: Compacting FUObjectHashTables data took   1.08ms
+[2026.02.24-12.00.19:147][516]LogChaosDD: Creating Chaos Debug Draw Scene for world Map2D
+[2026.02.24-12.00.19:149][516]LogPlayLevel: PIE: World Init took: (0.001891s)
+[2026.02.24-12.00.19:150][516]LogAudio: Display: Creating Audio Device:                 Id: 27, Scope: Unique, Realtime: True
+[2026.02.24-12.00.19:150][516]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.02.24-12.00.19:150][516]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.02.24-12.00.19:150][516]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.02.24-12.00.19:150][516]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.02.24-12.00.19:150][516]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.02.24-12.00.19:150][516]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.02.24-12.00.19:150][516]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.02.24-12.00.19:150][516]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.02.24-12.00.19:150][516]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.02.24-12.00.19:150][516]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.02.24-12.00.19:150][516]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.02.24-12.00.19:152][516]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.02.24-12.00.19:175][516]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Realtek(R) Audio)
+[2026.02.24-12.00.19:176][516]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.02.24-12.00.19:176][516]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.02.24-12.00.19:176][516]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.02.24-12.00.19:177][516]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=27
+[2026.02.24-12.00.19:177][516]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=27
+[2026.02.24-12.00.19:180][516]LogInit: FAudioDevice initialized with ID 27.
+[2026.02.24-12.00.19:180][516]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=27
+[2026.02.24-12.00.19:180][516]LogAudio: Display: Audio Device (ID: 27) registered with world 'Map2D'.
+[2026.02.24-12.00.19:180][516]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=27
+[2026.02.24-12.00.19:180][516]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 27
+[2026.02.24-12.00.19:185][516]LogLoad: Game class is 'GM_Platformer_C'
+[2026.02.24-12.00.19:186][516]LogWorld: Bringing World /Game/Maps/UEDPIE_0_Map2D.Map2D up for play (max tick rate 60) at 2026.02.24-13.00.19
+[2026.02.24-12.00.19:186][516]LogWorld: Bringing up level for play took: 0.000914
+[2026.02.24-12.00.19:190][516]LogOnline: OSS: Created online subsystem instance for: :Context_35
+[2026.02.24-12.00.19:192][516]PIE: Server logged in
+[2026.02.24-12.00.19:195][516]PIE: Play in editor total start time 0,17 seconds.
+[2026.02.24-12.00.22:204][695]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.02.24-12.00.22:205][695]LogWorld: BeginTearingDown for /Game/Maps/UEDPIE_0_Map2D
+[2026.02.24-12.00.22:205][695]LogWorld: UWorld::CleanupWorld for Map2D, bSessionEnded=true, bCleanupResources=true
+[2026.02.24-12.00.22:205][695]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.02.24-12.00.22:207][695]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.02.24-12.00.22:209][695]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.02.24-12.00.22:235][695]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.02.24-12.00.22:235][695]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 27
+[2026.02.24-12.00.22:235][695]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=27, StreamState=4
+[2026.02.24-12.00.22:238][695]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=27, StreamState=2
+[2026.02.24-12.00.22:245][695]LogUObjectHash: Compacting FUObjectHashTables data took   1.10ms
+[2026.02.24-12.00.22:320][696]LogPlayLevel: Display: Destroying online subsystem :Context_35
