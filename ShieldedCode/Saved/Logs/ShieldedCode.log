@@ -4598,3 +4598,156 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.02.24-12.09.33:910][270]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
 [2026.02.24-12.09.33:910][270]AssetCheck: /Game/Inputs/IMC_PlatformerPlayer1 Validating asset
 [2026.02.24-12.09.33:932][270]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Saved/SourceControl/UncontrolledChangelists.json
+[2026.02.24-12.11.35:158][684]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 11860.195312
+[2026.02.24-12.11.36:159][687]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.02.24-12.11.36:159][687]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 11860.863281, Update Interval: 320.504761
+[2026.02.24-12.12.04:675][ 30]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.02.24-12.12.04:682][ 30]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.02.24-12.12.04:682][ 30]LogPlayLevel: Creating play world package: /Game/Maps/UEDPIE_0_Map2D
+[2026.02.24-12.12.04:684][ 30]LogPlayLevel: PIE: StaticDuplicateObject took: (0.001547s)
+[2026.02.24-12.12.04:684][ 30]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Maps/Map2D.Map2D to /Game/Maps/UEDPIE_0_Map2D.Map2D (0.001591s)
+[2026.02.24-12.12.04:721][ 30]LogUObjectHash: Compacting FUObjectHashTables data took   1.23ms
+[2026.02.24-12.12.04:722][ 30]LogChaosDD: Creating Chaos Debug Draw Scene for world Map2D
+[2026.02.24-12.12.04:725][ 30]LogPlayLevel: PIE: World Init took: (0.001895s)
+[2026.02.24-12.12.04:726][ 30]LogAudio: Display: Creating Audio Device:                 Id: 29, Scope: Unique, Realtime: True
+[2026.02.24-12.12.04:726][ 30]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.02.24-12.12.04:726][ 30]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.02.24-12.12.04:726][ 30]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.02.24-12.12.04:726][ 30]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.02.24-12.12.04:726][ 30]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.02.24-12.12.04:726][ 30]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.02.24-12.12.04:726][ 30]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.02.24-12.12.04:726][ 30]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.02.24-12.12.04:726][ 30]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.02.24-12.12.04:726][ 30]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.02.24-12.12.04:726][ 30]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.02.24-12.12.04:729][ 30]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.02.24-12.12.04:754][ 30]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Realtek(R) Audio)
+[2026.02.24-12.12.04:754][ 30]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.02.24-12.12.04:754][ 30]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.02.24-12.12.04:754][ 30]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.02.24-12.12.04:754][ 30]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=29
+[2026.02.24-12.12.04:754][ 30]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=29
+[2026.02.24-12.12.04:757][ 30]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=29
+[2026.02.24-12.12.04:757][ 30]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=29
+[2026.02.24-12.12.04:757][ 30]LogInit: FAudioDevice initialized with ID 29.
+[2026.02.24-12.12.04:757][ 30]LogAudio: Display: Audio Device (ID: 29) registered with world 'Map2D'.
+[2026.02.24-12.12.04:757][ 30]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 29
+[2026.02.24-12.12.04:762][ 30]LogLoad: Game class is 'GM_Platformer_C'
+[2026.02.24-12.12.04:762][ 30]LogWorld: Bringing World /Game/Maps/UEDPIE_0_Map2D.Map2D up for play (max tick rate 60) at 2026.02.24-13.12.04
+[2026.02.24-12.12.04:764][ 30]LogWorld: Bringing up level for play took: 0.000901
+[2026.02.24-12.12.04:766][ 30]LogOnline: OSS: Created online subsystem instance for: :Context_37
+[2026.02.24-12.12.04:769][ 30]PIE: Server logged in
+[2026.02.24-12.12.04:772][ 30]PIE: Play in editor total start time 0,09 seconds.
+[2026.02.24-12.12.06:785][149]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.02.24-12.12.06:785][149]LogWorld: BeginTearingDown for /Game/Maps/UEDPIE_0_Map2D
+[2026.02.24-12.12.06:785][149]LogWorld: UWorld::CleanupWorld for Map2D, bSessionEnded=true, bCleanupResources=true
+[2026.02.24-12.12.06:785][149]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.02.24-12.12.06:787][149]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.02.24-12.12.06:791][149]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.02.24-12.12.06:821][149]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.02.24-12.12.06:821][149]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 29
+[2026.02.24-12.12.06:821][149]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=29, StreamState=4
+[2026.02.24-12.12.06:824][149]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=29, StreamState=2
+[2026.02.24-12.12.06:830][149]LogUObjectHash: Compacting FUObjectHashTables data took   1.10ms
+[2026.02.24-12.12.06:908][150]LogPlayLevel: Display: Destroying online subsystem :Context_37
+[2026.02.24-12.14.20:942][662]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.02.24-12.14.20:951][662]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.02.24-12.14.20:951][662]LogPlayLevel: Creating play world package: /Game/Maps/UEDPIE_0_Map2D
+[2026.02.24-12.14.20:953][662]LogPlayLevel: PIE: StaticDuplicateObject took: (0.001749s)
+[2026.02.24-12.14.20:953][662]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Maps/Map2D.Map2D to /Game/Maps/UEDPIE_0_Map2D.Map2D (0.001797s)
+[2026.02.24-12.14.20:981][662]LogUObjectHash: Compacting FUObjectHashTables data took   1.15ms
+[2026.02.24-12.14.20:984][662]LogChaosDD: Creating Chaos Debug Draw Scene for world Map2D
+[2026.02.24-12.14.20:986][662]LogPlayLevel: PIE: World Init took: (0.001975s)
+[2026.02.24-12.14.20:987][662]LogAudio: Display: Creating Audio Device:                 Id: 30, Scope: Unique, Realtime: True
+[2026.02.24-12.14.20:987][662]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.02.24-12.14.20:987][662]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.02.24-12.14.20:987][662]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.02.24-12.14.20:987][662]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.02.24-12.14.20:987][662]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.02.24-12.14.20:987][662]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.02.24-12.14.20:987][662]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.02.24-12.14.20:987][662]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.02.24-12.14.20:987][662]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.02.24-12.14.20:987][662]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.02.24-12.14.20:987][662]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.02.24-12.14.20:990][662]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.02.24-12.14.21:012][662]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Realtek(R) Audio)
+[2026.02.24-12.14.21:012][662]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.02.24-12.14.21:012][662]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.02.24-12.14.21:012][662]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.02.24-12.14.21:013][662]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=30
+[2026.02.24-12.14.21:013][662]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=30
+[2026.02.24-12.14.21:017][662]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=30
+[2026.02.24-12.14.21:017][662]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=30
+[2026.02.24-12.14.21:017][662]LogInit: FAudioDevice initialized with ID 30.
+[2026.02.24-12.14.21:017][662]LogAudio: Display: Audio Device (ID: 30) registered with world 'Map2D'.
+[2026.02.24-12.14.21:017][662]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 30
+[2026.02.24-12.14.21:021][662]LogLoad: Game class is 'GM_Platformer_C'
+[2026.02.24-12.14.21:022][662]LogWorld: Bringing World /Game/Maps/UEDPIE_0_Map2D.Map2D up for play (max tick rate 60) at 2026.02.24-13.14.21
+[2026.02.24-12.14.21:022][662]LogWorld: Bringing up level for play took: 0.001069
+[2026.02.24-12.14.21:025][662]LogOnline: OSS: Created online subsystem instance for: :Context_38
+[2026.02.24-12.14.21:028][662]PIE: Server logged in
+[2026.02.24-12.14.21:031][662]PIE: Play in editor total start time 0,081 seconds.
+[2026.02.24-12.14.22:005][718]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.02.24-12.14.22:005][718]LogWorld: BeginTearingDown for /Game/Maps/UEDPIE_0_Map2D
+[2026.02.24-12.14.22:005][718]LogWorld: UWorld::CleanupWorld for Map2D, bSessionEnded=true, bCleanupResources=true
+[2026.02.24-12.14.22:005][718]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.02.24-12.14.22:007][718]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.02.24-12.14.22:010][718]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.02.24-12.14.22:037][718]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.02.24-12.14.22:037][718]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 30
+[2026.02.24-12.14.22:037][718]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=30, StreamState=4
+[2026.02.24-12.14.22:040][718]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=30, StreamState=2
+[2026.02.24-12.14.22:047][718]LogUObjectHash: Compacting FUObjectHashTables data took   1.03ms
+[2026.02.24-12.14.22:115][719]LogPlayLevel: Display: Destroying online subsystem :Context_38
+[2026.02.24-12.17.15:386][434]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.02.24-12.17.15:394][434]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.02.24-12.17.15:394][434]LogPlayLevel: Creating play world package: /Game/Maps/UEDPIE_0_Map2D
+[2026.02.24-12.17.15:396][434]LogPlayLevel: PIE: StaticDuplicateObject took: (0.001731s)
+[2026.02.24-12.17.15:396][434]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Maps/Map2D.Map2D to /Game/Maps/UEDPIE_0_Map2D.Map2D (0.001779s)
+[2026.02.24-12.17.15:429][434]LogUObjectHash: Compacting FUObjectHashTables data took   1.45ms
+[2026.02.24-12.17.15:432][434]LogChaosDD: Creating Chaos Debug Draw Scene for world Map2D
+[2026.02.24-12.17.15:433][434]LogPlayLevel: PIE: World Init took: (0.002139s)
+[2026.02.24-12.17.15:434][434]LogAudio: Display: Creating Audio Device:                 Id: 31, Scope: Unique, Realtime: True
+[2026.02.24-12.17.15:434][434]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.02.24-12.17.15:434][434]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.02.24-12.17.15:434][434]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.02.24-12.17.15:434][434]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.02.24-12.17.15:434][434]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.02.24-12.17.15:434][434]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.02.24-12.17.15:434][434]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.02.24-12.17.15:434][434]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.02.24-12.17.15:434][434]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.02.24-12.17.15:434][434]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.02.24-12.17.15:434][434]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.02.24-12.17.15:437][434]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.02.24-12.17.15:461][434]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Realtek(R) Audio)
+[2026.02.24-12.17.15:462][434]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.02.24-12.17.15:462][434]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.02.24-12.17.15:462][434]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.02.24-12.17.15:463][434]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=31
+[2026.02.24-12.17.15:463][434]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=31
+[2026.02.24-12.17.15:465][434]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=31
+[2026.02.24-12.17.15:465][434]LogInit: FAudioDevice initialized with ID 31.
+[2026.02.24-12.17.15:465][434]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=31
+[2026.02.24-12.17.15:465][434]LogAudio: Display: Audio Device (ID: 31) registered with world 'Map2D'.
+[2026.02.24-12.17.15:465][434]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 31
+[2026.02.24-12.17.15:470][434]LogLoad: Game class is 'GM_Platformer_C'
+[2026.02.24-12.17.15:471][434]LogWorld: Bringing World /Game/Maps/UEDPIE_0_Map2D.Map2D up for play (max tick rate 60) at 2026.02.24-13.17.15
+[2026.02.24-12.17.15:471][434]LogWorld: Bringing up level for play took: 0.000991
+[2026.02.24-12.17.15:475][434]LogOnline: OSS: Created online subsystem instance for: :Context_39
+[2026.02.24-12.17.15:477][434]PIE: Server logged in
+[2026.02.24-12.17.15:480][434]PIE: Play in editor total start time 0,086 seconds.
+[2026.02.24-12.17.16:366][485]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.02.24-12.17.16:366][485]LogWorld: BeginTearingDown for /Game/Maps/UEDPIE_0_Map2D
+[2026.02.24-12.17.16:366][485]LogWorld: UWorld::CleanupWorld for Map2D, bSessionEnded=true, bCleanupResources=true
+[2026.02.24-12.17.16:366][485]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.02.24-12.17.16:367][485]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.02.24-12.17.16:371][485]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.02.24-12.17.16:405][485]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.02.24-12.17.16:405][485]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 31
+[2026.02.24-12.17.16:405][485]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=31, StreamState=4
+[2026.02.24-12.17.16:408][485]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=31, StreamState=2
+[2026.02.24-12.17.16:416][485]LogUObjectHash: Compacting FUObjectHashTables data took   1.10ms
+[2026.02.24-12.17.16:484][486]LogPlayLevel: Display: Destroying online subsystem :Context_39
