@@ -4500,3 +4500,104 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.02.24-12.05.54:371][747]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 11519.428711
 [2026.02.24-12.05.55:373][750]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
 [2026.02.24-12.05.55:373][750]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 11520.095703, Update Interval: 304.273804
+[2026.02.24-12.08.58:041][370]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.02.24-12.08.58:049][370]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.02.24-12.08.58:049][370]LogPlayLevel: Creating play world package: /Game/Maps/UEDPIE_0_Map2D
+[2026.02.24-12.08.58:051][370]LogPlayLevel: PIE: StaticDuplicateObject took: (0.001749s)
+[2026.02.24-12.08.58:051][370]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Maps/Map2D.Map2D to /Game/Maps/UEDPIE_0_Map2D.Map2D (0.001799s)
+[2026.02.24-12.08.58:086][370]LogUObjectHash: Compacting FUObjectHashTables data took   1.15ms
+[2026.02.24-12.08.58:089][370]LogChaosDD: Creating Chaos Debug Draw Scene for world Map2D
+[2026.02.24-12.08.58:090][370]LogPlayLevel: PIE: World Init took: (0.001960s)
+[2026.02.24-12.08.58:091][370]LogAudio: Display: Creating Audio Device:                 Id: 28, Scope: Unique, Realtime: True
+[2026.02.24-12.08.58:091][370]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.02.24-12.08.58:091][370]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.02.24-12.08.58:091][370]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.02.24-12.08.58:091][370]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.02.24-12.08.58:091][370]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.02.24-12.08.58:091][370]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.02.24-12.08.58:091][370]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.02.24-12.08.58:091][370]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.02.24-12.08.58:091][370]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.02.24-12.08.58:091][370]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.02.24-12.08.58:091][370]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.02.24-12.08.58:095][370]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.02.24-12.08.58:119][370]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Realtek(R) Audio)
+[2026.02.24-12.08.58:119][370]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.02.24-12.08.58:119][370]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.02.24-12.08.58:119][370]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.02.24-12.08.58:120][370]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=28
+[2026.02.24-12.08.58:120][370]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=28
+[2026.02.24-12.08.58:123][370]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=28
+[2026.02.24-12.08.58:123][370]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=28
+[2026.02.24-12.08.58:123][370]LogInit: FAudioDevice initialized with ID 28.
+[2026.02.24-12.08.58:123][370]LogAudio: Display: Audio Device (ID: 28) registered with world 'Map2D'.
+[2026.02.24-12.08.58:123][370]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 28
+[2026.02.24-12.08.58:128][370]LogLoad: Game class is 'GM_Platformer_C'
+[2026.02.24-12.08.58:129][370]LogWorld: Bringing World /Game/Maps/UEDPIE_0_Map2D.Map2D up for play (max tick rate 60) at 2026.02.24-13.08.58
+[2026.02.24-12.08.58:129][370]LogWorld: Bringing up level for play took: 0.000934
+[2026.02.24-12.08.58:132][370]LogOnline: OSS: Created online subsystem instance for: :Context_36
+[2026.02.24-12.08.58:134][370]PIE: Server logged in
+[2026.02.24-12.08.58:137][370]PIE: Play in editor total start time 0,088 seconds.
+[2026.02.24-12.09.04:265][736]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.02.24-12.09.04:265][736]LogWorld: BeginTearingDown for /Game/Maps/UEDPIE_0_Map2D
+[2026.02.24-12.09.04:265][736]LogWorld: UWorld::CleanupWorld for Map2D, bSessionEnded=true, bCleanupResources=true
+[2026.02.24-12.09.04:265][736]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.02.24-12.09.04:266][736]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.02.24-12.09.04:271][736]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.02.24-12.09.04:300][736]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.02.24-12.09.04:300][736]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 28
+[2026.02.24-12.09.04:300][736]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=28, StreamState=4
+[2026.02.24-12.09.04:302][736]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=28, StreamState=2
+[2026.02.24-12.09.04:310][736]LogUObjectHash: Compacting FUObjectHashTables data took   1.09ms
+[2026.02.24-12.09.04:389][737]LogPlayLevel: Display: Destroying online subsystem :Context_36
+[2026.02.24-12.09.07:486][916]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.02.24-12.09.07:600][916]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Blueprints/BP_Player] ([2] browsable assets)...
+[2026.02.24-12.09.07:600][916]OBJ SavePackage: Finished generating thumbnails for package [/Game/Blueprints/BP_Player]
+[2026.02.24-12.09.07:600][916]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Blueprints/BP_Player" FILE="../../../../../../Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Content/Blueprints/BP_Player.uasset" SILENT=true
+[2026.02.24-12.09.07:612][916]LogSavePackage: Moving output files for package: /Game/Blueprints/BP_Player
+[2026.02.24-12.09.07:613][916]LogSavePackage: Moving '../../../../../../Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Saved/BP_PlayerFD52372B4A70D52192DEBD8B4B7AEA12.tmp' to '../../../../../../Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Content/Blueprints/BP_Player.uasset'
+[2026.02.24-12.09.07:628][916]LogFileHelpers: InternalPromptForCheckoutAndSave took 141.668 ms (total: 2.12 sec)
+[2026.02.24-12.09.07:746][916]LogContentValidation: Display: Starting to validate 1 assets
+[2026.02.24-12.09.07:746][916]LogContentValidation: Enabled validators:
+[2026.02.24-12.09.07:746][916]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.02.24-12.09.07:746][916]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.02.24-12.09.07:746][916]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.02.24-12.09.07:746][916]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.02.24-12.09.07:746][916]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.02.24-12.09.07:746][916]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.02.24-12.09.07:746][916]AssetCheck: /Game/Blueprints/BP_Player Validating asset
+[2026.02.24-12.09.09:202][  1]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.02.24-12.09.09:308][  1]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Maps/Map2D" FILE="../../../../../../Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Content/Maps/Map2D.umap" SILENT=true AUTOSAVING=false KEEPDIRTY=false
+[2026.02.24-12.09.09:357][  1]LogUObjectHash: Compacting FUObjectHashTables data took   1.15ms
+[2026.02.24-12.09.09:365][  1]LogSavePackage: Moving output files for package: /Game/Maps/Map2D
+[2026.02.24-12.09.09:365][  1]LogSavePackage: Moving '../../../../../../Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Saved/Map2D76A90EB44783D884FBD3D6B4AAE5A328.tmp' to '../../../../../../Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Content/Maps/Map2D.umap'
+[2026.02.24-12.09.09:375][  1]LogFileHelpers: Saving map 'Map2D' took 0.068
+[2026.02.24-12.09.09:390][  1]LogFileHelpers: InternalPromptForCheckoutAndSave took 187.400 ms (total: 2.31 sec)
+[2026.02.24-12.09.09:501][  1]LogContentValidation: Display: Starting to validate 1 assets
+[2026.02.24-12.09.09:501][  1]LogContentValidation: Enabled validators:
+[2026.02.24-12.09.09:501][  1]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.02.24-12.09.09:501][  1]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.02.24-12.09.09:501][  1]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.02.24-12.09.09:501][  1]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.02.24-12.09.09:501][  1]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.02.24-12.09.09:501][  1]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.02.24-12.09.09:501][  1]AssetCheck: /Game/Maps/Map2D Validating asset
+[2026.02.24-12.09.33:650][270]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.02.24-12.09.33:775][270]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Inputs/IMC_PlatformerPlayer1] ([1] browsable assets)...
+[2026.02.24-12.09.33:775][270]OBJ SavePackage: Finished generating thumbnails for package [/Game/Inputs/IMC_PlatformerPlayer1]
+[2026.02.24-12.09.33:777][270]LogSavePackage: Moving output files for package: /Game/Inputs/IMC_PlatformerPlayer1
+[2026.02.24-12.09.33:777][270]LogSavePackage: Moving '../../../../../../Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Saved/IMC_PlatformerPlayer1ECAB7D2141E96669684339ABE8F4E8CC.tmp' to '../../../../../../Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Content/Inputs/IMC_PlatformerPlayer1.uasset'
+[2026.02.24-12.09.33:789][270]LogFileHelpers: InternalPromptForCheckoutAndSave took 140.223 ms (total: 2.45 sec)
+[2026.02.24-12.09.33:910][270]LogContentValidation: Display: Starting to validate 1 assets
+[2026.02.24-12.09.33:910][270]LogContentValidation: Enabled validators:
+[2026.02.24-12.09.33:910][270]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.02.24-12.09.33:910][270]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.02.24-12.09.33:910][270]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.02.24-12.09.33:910][270]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.02.24-12.09.33:910][270]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.02.24-12.09.33:910][270]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.02.24-12.09.33:910][270]AssetCheck: /Game/Inputs/IMC_PlatformerPlayer1 Validating asset
+[2026.02.24-12.09.33:932][270]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Saved/SourceControl/UncontrolledChangelists.json
+[2026.02.24-12.11.35:158][684]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 11860.195312
+[2026.02.24-12.11.36:159][687]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.02.24-12.11.36:159][687]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 11860.863281, Update Interval: 320.504761
