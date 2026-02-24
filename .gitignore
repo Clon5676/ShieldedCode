@@ -76,6 +76,7 @@ Plugins/**/Intermediate/*
 # Cache files for the editor to use
 DerivedDataCache/*
 
+
 # Project-specific
 FileOpenOrder/
 
@@ -86,5 +87,5 @@ FileOpenOrder/
 /Crashes/
 
 /Logs/*
-/ShieldedCode/Saved/Logs
-/ShieldedCode/Saved
+ShieldedCode/Saved/Logs/*
+
