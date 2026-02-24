@@ -4433,3 +4433,5 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.02.24-11.52.10:406][746]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 10695.470703
 [2026.02.24-11.52.11:405][749]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
 [2026.02.24-11.52.11:405][749]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 10696.137695, Update Interval: 359.240082
+[2026.02.24-11.55.44:829][389]LogAssetRegistry: Warning: C:/Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Content/Blueprints\NewBlueprint.uasset: package was marked as deleted in editor, but has been modified on disk. It will once again be returned from AssetRegistry queries.
+[2026.02.24-11.55.46:414][394]LogDerivedDataCache: C:/Users/javic/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:00.000 and deleted 0 files with total size 0 MiB and 0 empty folders. Scanned 0 files in 1 folders with total size 0 MiB.
