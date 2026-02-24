@@ -4582,3 +4582,19 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.02.24-12.09.09:501][  1]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
 [2026.02.24-12.09.09:501][  1]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
 [2026.02.24-12.09.09:501][  1]AssetCheck: /Game/Maps/Map2D Validating asset
+[2026.02.24-12.09.33:650][270]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.02.24-12.09.33:775][270]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Inputs/IMC_PlatformerPlayer1] ([1] browsable assets)...
+[2026.02.24-12.09.33:775][270]OBJ SavePackage: Finished generating thumbnails for package [/Game/Inputs/IMC_PlatformerPlayer1]
+[2026.02.24-12.09.33:777][270]LogSavePackage: Moving output files for package: /Game/Inputs/IMC_PlatformerPlayer1
+[2026.02.24-12.09.33:777][270]LogSavePackage: Moving '../../../../../../Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Saved/IMC_PlatformerPlayer1ECAB7D2141E96669684339ABE8F4E8CC.tmp' to '../../../../../../Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Content/Inputs/IMC_PlatformerPlayer1.uasset'
+[2026.02.24-12.09.33:789][270]LogFileHelpers: InternalPromptForCheckoutAndSave took 140.223 ms (total: 2.45 sec)
+[2026.02.24-12.09.33:910][270]LogContentValidation: Display: Starting to validate 1 assets
+[2026.02.24-12.09.33:910][270]LogContentValidation: Enabled validators:
+[2026.02.24-12.09.33:910][270]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.02.24-12.09.33:910][270]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.02.24-12.09.33:910][270]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.02.24-12.09.33:910][270]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.02.24-12.09.33:910][270]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.02.24-12.09.33:910][270]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.02.24-12.09.33:910][270]AssetCheck: /Game/Inputs/IMC_PlatformerPlayer1 Validating asset
+[2026.02.24-12.09.33:932][270]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Saved/SourceControl/UncontrolledChangelists.json
