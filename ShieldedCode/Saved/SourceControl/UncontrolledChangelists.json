@@ -5,8 +5,6 @@
 			"guid": "00000000000000000000000000000000",
 			"description": "Default Uncontrolled Changelist",
 			"files": [
-				"C:/Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Content/levels/Testing.umap",
-				"C:/Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Content/Blueprints/NewBlueprint.uasset",
 				"C:/Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Content/Maps/Map2D.umap",
 				"C:/Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Content/Imports/PaperAssets/Environment/TM_Stage.uasset",
 				"C:/Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Content/Imports/PaperAssets/Environment/TileSets/T_BackgroundTrees_TileSet.uasset",
@@ -17,8 +15,6 @@
 				"C:/Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Content/Imports/PaperAssets/Environment/Padded/T_ForegroundTreesPadded.uasset",
 				"C:/Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Content/Imports/PaperAssets/Environment/Padded/T_SkyPadded.uasset",
 				"C:/Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Content/Imports/PaperAssets/Environment/Padded/T_TilesMainPadded.uasset",
-				"C:/Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Content/Imports/PaperAssets/Character/FB_PlayerIdle.uasset",
-				"C:/Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Content/Imports/PaperAssets/Character/FB_PlayerRun.uasset",
 				"C:/Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Content/Imports/PaperAssets/Character/Sprites/Character_Sprite_0.uasset",
 				"C:/Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Content/Imports/PaperAssets/Character/Sprites/Character_Sprite_1.uasset",
 				"C:/Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Content/Imports/PaperAssets/Character/Sprites/Character_Sprite_2.uasset",
@@ -39,10 +35,21 @@
 				"C:/Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Content/Imports/PaperAssets/Character/Flipbooks/FB_PlayerFall.uasset",
 				"C:/Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Content/Blueprints/BP_Player.uasset",
 				"C:/Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Content/Blueprints/GM_Platformer.uasset",
-				"C:/Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Content/Inputs/ActionsPlayer1/IA_Jump.uasset",
-				"C:/Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Content/Inputs/ActionsPlayer1/IA_Move.uasset",
 				"C:/Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Content/Inputs/Actions/IA_Move.uasset",
-				"C:/Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Content/Inputs/Actions/IA_Jump.uasset"
+				"C:/Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Content/Inputs/Actions/IA_Jump.uasset",
+				"C:/Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Content/Inputs/IMC_PlatformerPlayer1.uasset",
+				"C:/Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Content/Imports/PaperAssets/Character/Character.uasset",
+				"C:/Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Content/Maps/hola.umap",
+				"C:/Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Content/Imports/PaperAssets/Environment/T_BackgroundTrees.uasset",
+				"C:/Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Content/Imports/PaperAssets/Environment/T_ForegroundTrees.uasset",
+				"C:/Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Content/Imports/PaperAssets/Environment/T_Sky.uasset",
+				"C:/Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Content/Imports/PaperAssets/Environment/T_TilesMain.uasset",
+				"C:/Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Content/levels/Testing.umap",
+				"C:/Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Content/Blueprints/NewBlueprint.uasset",
+				"C:/Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Content/Imports/PaperAssets/Character/FB_PlayerIdle.uasset",
+				"C:/Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Content/Imports/PaperAssets/Character/FB_PlayerRun.uasset",
+				"C:/Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Content/Inputs/ActionsPlayer1/IA_Jump.uasset",
+				"C:/Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Content/Inputs/ActionsPlayer1/IA_Move.uasset"
 			]
 		}
 	]
