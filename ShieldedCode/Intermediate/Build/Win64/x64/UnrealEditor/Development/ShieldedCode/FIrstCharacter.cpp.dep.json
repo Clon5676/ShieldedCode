@@ -1,0 +1,15 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\javic\\documents\\tsp\\cassioppe\\shieldedcode\\shieldedcode\\source\\shieldedcode\\private\\firstcharacter.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\javic\\documents\\tsp\\cassioppe\\shieldedcode\\shieldedcode\\intermediate\\build\\win64\\x64\\shieldedcodeeditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.inclorderunreal5_4.h.pch",
+        "Includes": [
+            "c:\\users\\javic\\documents\\tsp\\cassioppe\\shieldedcode\\shieldedcode\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\shieldedcode\\definitions.shieldedcode.h",
+            "c:\\users\\javic\\documents\\tsp\\cassioppe\\shieldedcode\\shieldedcode\\source\\shieldedcode\\public\\firstcharacter.h",
+            "c:\\users\\javic\\documents\\tsp\\cassioppe\\shieldedcode\\shieldedcode\\intermediate\\build\\win64\\unrealeditor\\inc\\shieldedcode\\uht\\firstcharacter.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

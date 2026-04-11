@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\.vsconfig" />
+    <Filter Include="Config">
+      <UniqueIdentifier>{FA535FFB-25E1-3D20-B416-52F9BE21E06E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\ShieldedCode.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{F31BBDD1-B3E8-3BCC-9652-680E16935819}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\ShieldedCode.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\ShieldedCodeEditor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <Filter Include="Source\ShieldedCode">
+      <UniqueIdentifier>{6ADA8E9F-0A29-3844-8DAE-9BD896678C18}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\ShieldedCode\Private">
+      <UniqueIdentifier>{F2158465-20FD-374C-A411-4E582274CD6C}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\ShieldedCode\Private\FIrstCharacter.cpp">
+      <Filter>Source\ShieldedCode\Private</Filter>
+    </ClCompile>
+    <Filter Include="Source\ShieldedCode\Public">
+      <UniqueIdentifier>{69257AB0-6FF1-3FF6-80FD-42C6F960AB08}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Source\ShieldedCode\Public\FIrstCharacter.h">
+      <Filter>Source\ShieldedCode\Public</Filter>
+    </ClInclude>
+    <None Include="..\..\Source\ShieldedCode\ShieldedCode.Build.cs">
+      <Filter>Source\ShieldedCode</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\ShieldedCode\ShieldedCode.cpp">
+      <Filter>Source\ShieldedCode</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\ShieldedCode\ShieldedCode.h">
+      <Filter>Source\ShieldedCode</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

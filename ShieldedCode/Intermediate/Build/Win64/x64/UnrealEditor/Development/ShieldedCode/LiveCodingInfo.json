@@ -1,0 +1,9 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.ShieldedCode.gen.cpp.obj": [
+			"FIrstCharacter.gen.cpp.obj",
+			"ShieldedCode.init.gen.cpp.obj"
+		]
+	}
+}

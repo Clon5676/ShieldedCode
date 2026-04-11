@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "ShieldedCode",
+			"Path": "..\\Source\\ShieldedCode.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "ShieldedCodeEditor",
+			"Path": "..\\Source\\ShieldedCodeEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

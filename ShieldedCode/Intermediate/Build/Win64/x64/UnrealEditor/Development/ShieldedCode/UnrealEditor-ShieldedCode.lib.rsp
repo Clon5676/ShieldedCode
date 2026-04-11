@@ -1,0 +1,15 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-ShieldedCode.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"C:/Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Intermediate/Build/Win64/x64/ShieldedCodeEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.InclOrderUnreal5_4.h.obj"
+"C:/Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Intermediate/Build/Win64/x64/UnrealEditor/Development/ShieldedCode/Module.ShieldedCode.gen.cpp.obj"
+"C:/Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Intermediate/Build/Win64/x64/UnrealEditor/Development/ShieldedCode/ShieldedCode.cpp.obj"
+"C:/Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Intermediate/Build/Win64/x64/UnrealEditor/Development/ShieldedCode/FIrstCharacter.cpp.obj"
+"C:/Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Intermediate/Build/Win64/x64/UnrealEditor/Development/ShieldedCode/PerModuleInline.gen.cpp.obj"
+"C:/Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Intermediate/Build/Win64/x64/UnrealEditor/Development/ShieldedCode/Default.rc2.res"
+/OUT:"C:/Users/javic/Documents/TSP/Cassioppe/ShieldedCode/ShieldedCode/Intermediate/Build/Win64/x64/UnrealEditor/Development/ShieldedCode/UnrealEditor-ShieldedCode.lib"
