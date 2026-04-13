@@ -1,3 +1,7 @@
-2026/04/11-12:18:08.268 7bb0 Reusing MANIFEST C:\Users\javic\Documents\TSP\Cassioppe\ShieldedCode\ShieldedCode\Saved\webcache_6613\Default\Local Storage\leveldb/MANIFEST-000001
-2026/04/11-12:18:08.274 7bb0 Recovering log #3
-2026/04/11-12:18:08.278 7bb0 Reusing old log C:\Users\javic\Documents\TSP\Cassioppe\ShieldedCode\ShieldedCode\Saved\webcache_6613\Default\Local Storage\leveldb/000003.log 
+2026/04/13-14:53:54.778 26f8 Reusing MANIFEST C:\Users\javic\Documents\TSP\Cassioppe\ShieldedCode\ShieldedCode\Saved\webcache_6613\Default\Local Storage\leveldb/MANIFEST-000001
+2026/04/13-14:53:54.789 26f8 Recovering log #3
+2026/04/13-14:53:54.789 26f8 Level-0 table #3: started
+2026/04/13-14:53:54.801 26f8 Level-0 table #3: 60322 bytes OK
+2026/04/13-14:53:54.802 26f8 Recovering log #4
+2026/04/13-14:53:54.812 26f8 Reusing old log C:\Users\javic\Documents\TSP\Cassioppe\ShieldedCode\ShieldedCode\Saved\webcache_6613\Default\Local Storage\leveldb/000004.log 
+2026/04/13-14:53:54.815 26f8 Delete type=0 #3
