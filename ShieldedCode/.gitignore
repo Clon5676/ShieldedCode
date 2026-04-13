@@ -73,6 +73,7 @@ ShieldedCode/Saved/*
 **/ShieldedCode/Saved/*
 **/Saved/webcache_*
 **/Saved/Logs/*
+Saved/
 
 # Compiled source files for the engine to use
 Intermediate/
