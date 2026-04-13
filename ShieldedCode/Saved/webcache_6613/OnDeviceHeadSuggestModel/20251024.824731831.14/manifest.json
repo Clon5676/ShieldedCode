@@ -1,5 +1,9 @@
 {
   "manifest_version": 2,
+<<<<<<< HEAD
   "name": "OnDeviceHeadSuggestENUS500000",
+=======
+  "name": "OnDeviceHeadSuggestFR500000",
+>>>>>>> origin/Iskander
   "version": "20251024.824731831.14"
 }
