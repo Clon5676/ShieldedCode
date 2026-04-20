@@ -1,6 +1,3 @@
-2026/04/13-15:41:12.531 66d0 Log #6: 17 ops saved to Table #7 OK
-2026/04/13-15:41:12.537 66d0 Archiving C:\Users\user\Documents\Unreal Projects\ShieldedCode\ShieldedCode\Saved\webcache_6613\Default\Site Characteristics Database/000006.log: OK
-2026/04/13-15:41:12.538 66d0 Table #4: 2 entries OK
-2026/04/13-15:41:12.539 66d0 Table #7: 17 entries OK
-2026/04/13-15:41:12.549 66d0 Archiving C:\Users\user\Documents\Unreal Projects\ShieldedCode\ShieldedCode\Saved\webcache_6613\Default\Site Characteristics Database/MANIFEST-000001: OK
-2026/04/13-15:41:12.588 66d0 **** Repaired leveldb C:\Users\user\Documents\Unreal Projects\ShieldedCode\ShieldedCode\Saved\webcache_6613\Default\Site Characteristics Database; recovered 2 files; 526 bytes. Some data may have been lost. ****
+2026/04/13-16:59:15.019 9744 Reusing MANIFEST C:\Users\user\Documents\Unreal Projects\ShieldedCode\ShieldedCode\Saved\webcache_6613\Default\Site Characteristics Database/MANIFEST-000001
+2026/04/13-16:59:15.022 9744 Recovering log #9
+2026/04/13-16:59:15.024 9744 Reusing old log C:\Users\user\Documents\Unreal Projects\ShieldedCode\ShieldedCode\Saved\webcache_6613\Default\Site Characteristics Database/000009.log 
